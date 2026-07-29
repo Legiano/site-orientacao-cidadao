@@ -2,9 +2,19 @@
 
 Projeto acadêmico desenvolvido no curso de Tecnologia em Sistemas para Internet – IFMS Campus Coxim.
 
+🔗 **[Acessar o site](https://site-orientacao-cidadao.vercel.app)**
+
 ## 🎯 Objetivo
 
 Auxiliar cidadãos no acesso a serviços públicos digitais por meio de orientações simples e acessíveis.
+
+## 📄 Páginas
+
+- **Início** — apresentação do site e seus objetivos
+- **Documentos** — como emitir documentos básicos
+- **Gov.br** — orientações para uso da plataforma Gov.br
+- **Telefones Úteis** — links e telefones úteis para serviços públicos
+- **Contato** — canal de contato
 
 ## 🛠️ Tecnologias
 
